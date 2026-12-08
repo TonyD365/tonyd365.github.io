@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tonyd365.github.io/World-MTR-Resourcepacks/sitemap.xml
